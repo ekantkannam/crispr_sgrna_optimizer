@@ -1,5 +1,7 @@
 # 🧬 CRISPR sgRNA Optimizer
 
+**Live Demo:** [Click here to launch the application](https://crisprsgrnaoptimizer-fphqpwsvxozeuxci9kvvam.streamlit.app)
+
 > Computational tool for designing and ranking guide RNAs for CRISPR-Cas9 gene editing.
 > Built for **Mandrake Bioworks** — Computational Biology Project.
 
